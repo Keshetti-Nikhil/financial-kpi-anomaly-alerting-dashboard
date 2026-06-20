@@ -1,0 +1,43 @@
+{
+  "points": 800000,
+  "nSeries": 160,
+  "anomalyRate": 0.03691,
+  "results": [
+    {
+      "detector": "static_threshold",
+      "precision": 1,
+      "recall": 0.0009879739719960482,
+      "f1": 0.001973997685657886,
+      "falsePositiveRate": 0,
+      "alertRate": 0.00003645414320193081,
+      "alerts": 29
+    },
+    {
+      "detector": "rolling_zscore",
+      "precision": 1,
+      "recall": 0.0034408748679862363,
+      "f1": 0.006858151694167176,
+      "falsePositiveRate": 0,
+      "alertRate": 0.00012696098149637974,
+      "alerts": 101
+    },
+    {
+      "detector": "rolling_robust_mad",
+      "precision": 0.03736446920369869,
+      "recall": 0.17868701665928524,
+      "f1": 0.06180513412715714,
+      "falsePositiveRate": 0.17637016472909953,
+      "alertRate": 0.1764556516492357,
+      "alerts": 140374
+    },
+    {
+      "detector": "seasonal_robust",
+      "precision": 0.8072806195432348,
+      "recall": 0.5575580008857698,
+      "f1": 0.6595736106073429,
+      "falsePositiveRate": 0.00509941044184884,
+      "alertRate": 0.02548396017699115,
+      "alerts": 20273
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+
+ RUN  v2.1.9 /Users/nikhilkeshetti/Projects/ai-portfolio/projects/financial-kpi-anomaly-alerting-dashboard
+
+ ✓ test/generate.test.ts (4 tests) 10ms
+ ✓ test/detectors.test.ts (4 tests) 14ms
+ ✓ test/bench.test.ts (6 tests) 2ms
+
+ Test Files  3 passed (3)
+      Tests  14 passed (14)
+   Start at  15:04:57
+   Duration  810ms (transform 188ms, setup 0ms, collect 674ms, tests 25ms, environment 0ms, prepare 148ms)
+
